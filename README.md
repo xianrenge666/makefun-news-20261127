@@ -1,3 +1,13 @@
+[![make.fun](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127)
+![Rank](https://make.fun/badge/news-image-20261127/xianrenge666/makefun-news-20261127/rank.svg)
+![Reward](https://make.fun/badge/news-image-20261127/xianrenge666/makefun-news-20261127/reward.svg)
+
+[Enter on make.fun](https://make.fun/bounty/news-image-20261127)
+
+
+
+
+
 # Meridian Ledger
 
 An original illustrated digest for Friday, 27 November 2026. The edition has 40 reports across 10 editorial regions and one global report. The news ledger retains the evidence dates, dated development, attribution, decision and links for every item.
