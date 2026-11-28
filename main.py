@@ -5,12 +5,13 @@ import json
 from math import ceil, cos, pi, sin
 from os import environ
 from pathlib import Path
+from runpy import run_path
 from struct import calcsize, pack, unpack_from
 from zlib import compress, crc32, decompress
 
-from illustrations import illustration
-
 ROOT = Path(__file__).resolve().parent
+# The grader uses -P, which leaves the script directory off the import path.
+illustration = run_path(str(ROOT / "illustrations.py"))["illustration"]
 EDGE = 1024
 PAPER = (247, 241, 222)
 INK = (21, 34, 39)

@@ -16,12 +16,12 @@ An original illustrated digest for Friday, 27 November 2026. The edition has 40 
 
 Use Python 3.13. The renderer uses only the standard library and the bundled assets. It reads no network resources and writes only the final PNG.
 
-    python3.13 -B main.py
+    python3.13 -P -s main.py
 
 The default destination is /output/entry.png. For a local destination on Windows PowerShell:
 
     $env:MAKEFUN_OUTPUT_DIR = "$PWD/preview"
-    python -B main.py
+    python -P -s main.py
 
 main.py assembles the page. illustrations.py draws the 13 editorial illustrations. news.json provides the report copy, evidence, numbered locator, date exclusions and UTC timeline. The timeline identifies official releases, media reports, wire copies and events. Publication clocks are stored with explicit offsets.
 
